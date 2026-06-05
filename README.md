@@ -2,7 +2,7 @@
 
 # Hi, I'm Apoorv Gupta 👋
 
-**Software Engineer · AI/ML · DSA · Competitive Programming**
+**Software Engineer · AI/ML · DSA · Competitive Programming · LeetCode Global Ranking Top 0.75%**
 
 [![GitHub followers](https://img.shields.io/github/followers/apoorv0220?style=for-the-badge&logo=github&color=181717)](https://github.com/apoorv0220)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apoorv-gupta-7a237a25a/)
@@ -28,7 +28,7 @@
 📊 Exploring **GenAI**, **Agentic Frameworks**, ML & Deep Learning  
 🌱 Growing in **Backend**, **AI & ML engineering**, and multi-tenant SaaS architecture  
 🧩 Practicing **DSA** daily and competing in **LeetCode contests**  
-🏆 **Top 100** in each of my last **3 LeetCode contests**  
+🏆 **Top 50** in each of my last **3 LeetCode contests**  
 🏗️ Building production AI products — RAG chatbots, e-commerce intelligence, document AI, and business automation
 
 ---
